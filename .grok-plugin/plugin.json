@@ -1,0 +1,15 @@
+{
+  "name": "plan-loop-executor",
+  "version": "0.4.0",
+  "description": "Execute written implementation plans through a controller-owned, test-first task loop for Claude Code.",
+  "author": {
+    "name": "Audienti",
+    "url": "https://audienti.com"
+  },
+  "repository": "https://github.com/audienti/plan-loop-executor",
+  "keywords": [
+    "audienti",
+    "engineering",
+    "plan-loop"
+  ]
+}
